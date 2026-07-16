@@ -23,9 +23,9 @@ description: CV in English
 ---  
 ---  
 
-## **Summary**
+## **Profile**
 
-I am a Software Engineer at 1Finity Inc. (seconded from Fujitsu), developing firmware for 5G base stations (vRAN) in C. I collaborate with a global team of over 100 members, handling a wide range of tasks from design and implementation to developing verification tools.
+I am a System Software Engineer at Fujitsu's Software Development Center, currently seconded to 1Finity Inc., where I develop system software for 5G mobile base stations. I collaborate with a global team of over 100 members, handling a wide range of tasks from specification review and design to implementation and testing.
 
 My interest in embedded systems began in high school and led me to major in it during my graduate studies, where I developed a control system for small drones (C++/Linux/RTOS) and published my work in a peer-reviewed international conference and journal. I also have hands-on experience developing firmware and device drivers for communication robots using STM32/I2C in C at Yukai Engineering Inc.
 
@@ -40,7 +40,7 @@ My strength lies in my ability to design optimal software based on a deep unders
 - While specializing in software, I am eager to actively engage in mechanical and electrical domains.
 
 ---
----  
+---
 
 ## **Languages**  
 
@@ -56,57 +56,64 @@ My strength lies in my ability to design optimal software based on a deep unders
 
 ## Work Experience  
 
-### **1Finity Inc., Japan** 
+### **Fujitsu Limited, Japan**
 
-**System Software Engineer** *(Jul. 2025 – Present)*  
-- **Developing System Software for 5G Base Stations (vRAN)**
+*(Apr. 2025 – Present)*
+
+**System Software Engineer (Seconded from 1Finity Inc.)** *(Jul. 2025 – Present)*
+- **Project: System Software Development for Mobile Phone Base Stations**
   - **Responsibilities**: Specification review, design, implementation, testing, and development of utility tools.
   - **Achievements**:
-    - Improved file parser processing speed by ~100x (from 3,000ms to 30ms) by optimizing the algorithm from $O(n^2)$ to $O(n)$.
-    - Increased development productivity by ~20x (from 300 to 6,000 LoC/person-month) by leveraging AI agents (GitHub Copilot, Windsurf) and shared the expertise within the department.
-  - **Environment**:
-    - OS: Linux
-    - Languages: C, Ruby, Go, Python
-    - Tools: Docker, GDB, Wireshark, Windsurf, GitHub Copilot
-  - **Team Size**: 100+ members
-  
+    - Achieved a **~1,000x speedup** in file parser processing (from 3,000ms to 30ms) by optimizing the algorithm from O(n²) to O(n).
+    - Increased development efficiency by **~20x** (from 300 to 6,000 LoC/person-month) using AI agents (GitHub Copilot, Windsurf) and documented this know-how for the department.
+    - Daily technical collaboration in English with the development team in India.
+  - **Environment**: OS: Linux; Languages: C, Ruby, Go, Python; Tools: Docker, GDB, Wireshark, Windsurf, GitHub Copilot.
+  - **Project Scale**: 100+ members overall (15 in my feature team).
+
+**Software Engineer** *(Apr. 2025 – Jul. 2025)*
+- **Project: New Employee Training**
+  - **Activities**: Business manners and software development technical training.
+  - **Environment**: OS: Windows; Languages: C, Java.
 ---  
 
-### **Fujitsu Limited, Japan** 
+### **Yukai Engineering Inc. / Part-time Employee, Japan**
 
-**Software Engineer** *(Jul. 2025 – Present)*  
-- **Seconded to 1Finity Inc.**  
- 
-**Software Engineer** *(Apr. 2025 – Jul. 2025)*  
-- **New Employee Training**
-  - Business etiquette, software development training (C, Java).
----  
+*(Apr. 2024 – Mar. 2025)*
 
-### **Yukai Engineering Inc., Japan** 
+**Embedded Software Engineer** *(Apr. 2024 – Mar. 2025)*
+- **Project: Firmware Development for Communication Robots**
+  - **Responsibilities**: Design, implementation.
+  - **Achievements**: Developed a "cuddle detection system" using an IMU and an "LED brightness control system" with an ambient light sensor.
+  - **Environment**: OS: Embedded Linux, Bare-metal; Language: C; Others: Embedded, STM32, I2C.
+  - **Project Scale**: ~10 members (4 software developers).
+- **Project: Visual Programming Environment for Educational Robots**
+  - **Responsibilities**: Specification review, design, implementation.
+  - **Achievements**: Added support for I/O devices (7-segment LED, record/play module) and implemented their drivers.
+  - **Environment**: OS: Bare-metal; Languages: C, TypeScript; Others: Embedded, Arduino.
+  - **Project Scale**: ~5 members (2 software developers).
 
-**Embedded Software Engineer (Part-time)** *(Apr. 2024 – Mar. 2025)*  
-- **Developed visual programming environments for educational robots**  
-  - [Team] 2 members  
-  - (Node.js, Arduino, Docker)  
-- **Developed firmware for communication robots**  
-  - [Team] 4 members  
-  - Developed a holding detection system  
-  - Implemented display brightness control based on ambient light  
-    - (Embedded, C, Sensor Processing, STM32)  
+---
 
-**Software Engineer (Internship)** *(Mar. 2024 – Mar. 2024)*  
-- **Developed educational robots and planning of workshops**  
+### **Tokai National Higher Education and Research System / Technical Assistant (Part-time), Japan**
 
----  
+*(Nov. 2022 – Mar. 2025)*
 
-### **Nagoya University, Japan**  
+**Technical Assistant** *(Nov. 2022 – Mar. 2025)*
+- **Project: Robot Simulation Environment Development**
+  - **Responsibilities**: Specification review, design, implementation, testing.
+  - **Achievements**: Built a digital twin and robot simulation environment using Unity.
+  - **Environment**: OS: Windows; Languages: C#, Go, Python; Others: Unity.
+  - **Project Scale**: 1 member.
 
-**Technical Assistant (Part-time)** *(Nov. 2022 – Mar. 2025)*  
-- **Researched SoS (System of Systems)**  
-- **Built robot simulation environment**  
-  - (Unity, NATS, ROS, C#, Go)  
-- **Evaluated robot development methods using interactive AI**  
-  - (AI, Robotics)  
+---
+
+### **Nagoya University, Japan**
+
+**Technical Assistant (Part-time)** *(Nov. 2022 – Mar. 2025)*
+- **Built robot simulation environment**
+  - (Unity, NATS, ROS, C#, Go)
+- **Evaluated robot development methods using interactive AI**
+  - (AI, Robotics)
 
 **Teaching Assistant (Part-time)** *(Jun. 2023 – Aug. 2023)*  
 - **Assisted with embedded systems PBL**  
