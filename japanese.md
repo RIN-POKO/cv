@@ -47,9 +47,8 @@ description: CV in Japanese
   - ネイティブ
 - 英語
   - ビジネスレベル （TOEIC-IP: 755）
-    - テキストベースのコミュニケーションやプレゼンは自信があります。
-    - 現職では、海外チームとコミュニケーションを取っています。
-    - バーバルコミュニケーションは、オンライン英会話等で精進中です。
+    - **話す・聞く**: 週に3回程度、海外メンバとの打ち合わせを実施。通訳のサポートも活用しつつ、積極的に英語での議論に参加。
+    - **読む・書く**: 日々海外メンバとTeams等でコミュニケーションを実施。
 
 ---
 ---
@@ -58,24 +57,27 @@ description: CV in Japanese
 
 ### **1Finity株式会社**
 
-**ファームウェアエンジニア** <br>（2025/07〜現在）
-
-- **5Gソフトウェア基地局開発（vRAN）​**
-  - 性能改善業務
-    - ファイルパーサー処理のアルゴリズムを見直し、計算量を $O(n^2)$ から $O(n)$ へ改善。
-    - （C, モバイルネットワーク）​
+**システムソフトウェアエンジニア** <br>（2025/07〜現在）
+- **5Gソフトウェア基地局開発（vRAN）**
+  - 【担当業務】仕様検討、設計、実装、テスト、治具ツール開発
+  - 【実績】
+    - ファイルパーサー処理のアルゴリズムを見直し、計算量を $O(n^2)$ から $O(n)$ へ改善。処理時間を3,000msから30msへ短縮（**約100倍の高速化**）。
+    - AIエージェント(GitHub Copilot, Windsurf)活用により、開発効率を300行/人月から6,000行/人月へ向上（**約20倍の効率化**）。活用ノウハウを事業部内に展開。
+  - 【開発環境】
+    - OS: Linux
+    - 言語: C, Ruby, Go, Python
+    - ツール: Docker, GDB, Wireshark, Windsurf, GitHub Copilot
+  - 【規模】100名超
 
 ---
 
 ### **富士通株式会社**
 
-**ファームウェアエンジニア** <br>（2025/07〜現在）
+**ソフトウェアエンジニア** <br>（2025/04〜現在）
 
-- **1Finity株式会社への出向​**
-
-**ソフトウェアエンジニア** <br>（2025/04〜7）
-
-- **新入社員研修**
+- 2025/07〜: **1Finity株式会社へ出向**
+- 2025/04〜2025/07: **新入社員研修**
+  - ビジネスマナー、ソフトウェア開発技術研修（C, Java）
 
 ---
 
@@ -83,16 +85,18 @@ description: CV in Japanese
 
 **組込みエンジニア** <br>（2024/04〜2025/03）
 
-- **教育用ロボットのビジュアルプログラミング環境開発​**
-  - 【開発メンバー】 2人
-  - （Node.js, Arduino, Docker）​
-- **コミュニケーションロボットのファームウェア開発​**
-  - 【開発メンバー】 4人
-  - 抱っこ検知システムの開発​
-  - 環境光に応じたディスプレイの明るさ制御​
-    - （組込み, C, センサー処理, STM32）​
-  
-**ソフトウェアエンジニア（インターンシップ）** <br>（2024/03〜2024/03）
+- **コミュニケーションロボットのファームウェア開発**（2024/09〜2025/03）
+  - 【担当業務】設計、実装
+  - 【実績】IMUを用いた「抱っこ検知システム」や、環境光センサによる「LED輝度制御システム」の開発。
+  - 【開発環境】組込みLinux, ベアメタル, C, STM32, I2C
+  - 【規模】10名
+- **教育用ロボットのビジュアルプログラミング環境開発**（2024/04〜2024/08）
+  - 【担当業務】仕様検討、設計、実装
+  - 【実績】入出力デバイス（7セグLED、再生・録音モジュール等）の追加対応およびドライバ実装。
+  - 【開発環境】ベアメタル, TypeScript, C, Docker, Node.js, Arduino
+  - 【規模】5名
+
+**ソフトウェアエンジニア（インターンシップ）** <br>（2024/03）
 
 - **教育用ロボットの開発/ワークショップの企画**
 
@@ -103,7 +107,7 @@ description: CV in Japanese
 **技術補佐員（アルバイト）** <br>（2022/11〜2025/03）
 
 - **ロボットシミュレーション環境開発**
-  - （ロボティクス, Unity, NATS, ROS, C#, Go）​
+  - （Unity, NATS, ROS, C#, Go）​
 - **対話型AIを活用したロボット開発手法の評価**
   - （AI, ロボティクス）​
 
@@ -118,7 +122,7 @@ description: CV in Japanese
 
 ### **ユカイ工学株式会社**
   
-**ソフトウェアエンジニア** <br>（2024/03〜2024/03）
+**ソフトウェアエンジニア** <br>（2024/03）
 
 - **教育用ロボットの開発/ワークショップの企画**
 
@@ -127,7 +131,7 @@ description: CV in Japanese
 
 ### **ソニー株式会社**
 
-**組込みソフトウェアエンジニア** <br>（2023/08〜2023/09）
+**組込みソフトウェアエンジニア** <br>（2023/08〜09）
 
 - **カメラの組込みソフトウェア開発**
   - 映像の傾き補正​
@@ -137,7 +141,7 @@ description: CV in Japanese
 
 ### **ルネサスエレクトロニクス株式会社**
 
-**アプリケーションエンジニア** <br>（2022/09〜2022/09）
+**アプリケーションエンジニア** <br>（2022/09）
 
 - **HEV/EV向けモータ制御システム改善の検討・実装・評価**
   - （MATLAB/Simulink）
@@ -146,7 +150,7 @@ description: CV in Japanese
 
 ### **トヨタ自動車株式会社**
 
-**ユーザーエクスペリエンスエンジニア**<br>（2022/09〜2022/09）
+**ユーザーエクスペリエンスエンジニア**<br>（2022/09）
 
 - **UI/UXアプリケーション開発**
   - 【開発メンバー】 3人
@@ -157,7 +161,7 @@ description: CV in Japanese
 
 ### **三菱電機エンジニアリング株式会社**
 
-**組込みソフトウェアエンジニア**<br>（2020/02〜2020/02）
+**組込みソフトウェアエンジニア**<br>（2020/02）
 
 - **FA機器の組込みソフトウェア開発**
   - （組込み, C）
@@ -166,7 +170,7 @@ description: CV in Japanese
 
 ### **ジェイテクト株式会社**
 
-**生産関係職**<br>（2019/02〜2019/03）
+**生産関係職**<br>（2019/02〜03）
 
 - **鉄道用ベアリングの組み立て・梱包業務**
   - （トヨタ生産方式）​
@@ -180,13 +184,9 @@ description: CV in Japanese
 
 **大学院情報学研究科情報システム学専攻 修士（情報学）**<br>（2022/04〜2025/03）
 
-- **【研究】低消費電力・軽量・汎用ドローン開発プラットフォームの構築**
-  - コア間の通信ライブラリの実装​
-  - シリアル通信によるマイコン間通信処理​
-  - センサー制御処理（GPSなど）
-    - （組込み, RTOS,マルチコア, C++）​
-- **自律移動ロボットのアプリケーション開発**
-    - （ROS1, LiDAR, SLAM）
+- **【研究】小型ドローンのファームウェア開発**
+  - 通信アーキテクチャ設計、コア間通信・シリアル通信処理の実装、センサ（GPS等）制御処理の実装
+  - 【開発環境】Linux, RTOS, C, C++, C#, Go, Docker, ROS, UART, JTAG, Wireshark, Raspberry Pi
 - **組込みシステムの研究及び学習に注力**  
   <details markdown="1">
   <summary style="cursor: pointer; font-weight: bold; background-color: #f6f8fa; padding: 8px; border-radius: 6px; border: 1px solid #d0d7de;">📚 主要履修内容 <small style="font-weight: normal; color: #656d76;">（クリック / タップで開閉）</small></summary>
@@ -299,36 +299,48 @@ description: CV in Japanese
 ---
 ---
 
-## **保有技術**
+## **技術スキル**
 
-### **言語**
-[![My Skills](https://skillicons.dev/icons?i=c,cpp,cs,go,py)](https://skillicons.dev)
+### **ソフトウェア**
+- **言語**: C, C++, Python, Go, C#, Java, TypeScript, Ruby
+- **低レイヤ技術**: Linux, RTOS, ベアメタル, HAL(ハードウェア抽象レイヤ)
+- **ネットワーク技術**: 5G, I2C, SPI, UART
 
-### **フレームワーク・ツール**
-[![My Skills](https://skillicons.dev/icons?i=docker,flutter,git,ros,unity)](https://skillicons.dev)
+### **ハードウェア**
+- **プラットフォーム**: Sony Spresense, Raspberry Pi, Arduino, STM32, Android
+- **電子技術**: 回路図・データシートの読解
+- **デバッグ**: GDB, JTAG (OpenOCD), オシロスコープ
 
-### **資格・免許**
+### **その他**
+- **フレームワーク・ツール**: Git, Docker, CI/CD, ROS, micro-ROS, NATS, Unity, MATLAB/Simulink
+- **AI技術**: GitHub Copilot, Windsurf
 
-- **応用情報技術者試験**
-- **基本情報処理技術者**
-- **修習技術者（情報工学部門）**
-- **Deep Learning for GENERAL**
-- **危険物取扱者乙種４類**
-- **工事担任者第二級デジタル通信**
-- **第二種電気工事士**
+---
+---
+
+## **資格・免許**
+
+- **勉強中**: エンベデッドシステムスペシャリスト
+- **2022年06月**: 応用情報技術者
+- **2021年04月**: 基本情報技術者
+- **2020年09月**: enPiT2組込みシステム分野QuadProプログラム 修了
+- **2020年07月**: JDLA Deep Learning for GENERAL 2020 #2
+- **2020年04月**: 修習技術者（情報工学）
+- **2017年01月**: 工事担任者第二級デジタル通信
+- **2016年10月**: 第二種電気工事士
 
 ---
 ---
 ## **学術論文**
 
-- Rintaro Okudera, Yixiao Li, Yutaka Matsubara, Hiroaki Takada, "A COTS-based Lightweight, Low-power and Versatile Companion Computer for Nano UAVs", Sensors & Transducers, Vol.268, No.1, pp. 37-44, Apr 2025. [[Link]](https://sensorsportal.com/p_3359.html)
+- Rintaro Okudera, et al. "A COTS-based Lightweight, Low-power and Versatile Companion Computer for Nano UAVs", Sensors & Transducers, Vol.268, No.1, pp. 37-44, Apr 2025. [[Link]](https://sensorsportal.com/p_3359.html)
 
 ---
 ---
 
 ## **国際会議（査読あり）**
 
-- Rintaro Okudera, Yixiao Li, Yutaka Matsubara, Hiroaki Takada, "A Lightweight, Low-Power and Versatile Companion Computer for Nano UAVs, Proceedings of the 1st International Conference on Drones and Unmanned Systems (DAUS' 2025), pp. 292-295, Granada, Spain, Feb 2025. [[Link]](https://doi.org/10.13140/RG.2.2.18747.94240)
+- Rintaro Okudera, et al. "A Lightweight, Low-Power and Versatile Companion Computer for Nano UAVs", Proceedings of the 1st International Conference on Drones and Unmanned Systems (DAUS' 2025), pp. 292-295, Granada, Spain, Feb 2025. [[Link]](https://doi.org/10.13140/RG.2.2.18747.94240)
 
 ---
 ---

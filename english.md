@@ -23,12 +23,23 @@ description: CV in English
 ---  
 ---  
 
-## **Motivation & Interests**
+## **Summary**
 
-- Passionate about creating things.   
-- Specialized in software, but eager to engage in mechanical and electrical domains as well.  
+I am a Software Engineer at 1Finity Inc. (seconded from Fujitsu), developing firmware for 5G base stations (vRAN) in C. I collaborate with a global team of over 100 members, handling a wide range of tasks from design and implementation to developing verification tools.
 
----  
+My interest in embedded systems began in high school and led me to major in it during my graduate studies, where I developed a control system for small drones (C++/Linux/RTOS) and published my work in a peer-reviewed international conference and journal. I also have hands-on experience developing firmware and device drivers for communication robots using STM32/I2C in C at Yukai Engineering Inc.
+
+My strength lies in my ability to design optimal software based on a deep understanding of hardware architecture (schematics, datasheets), and I am skilled in optimization and technical specification adjustments with overseas vendors and teams in English.
+
+---
+---
+
+## **Interests**
+
+- Passionate about creating things, especially those that enrich daily life.
+- While specializing in software, I am eager to actively engage in mechanical and electrical domains.
+
+---
 ---  
 
 ## **Languages**  
@@ -38,7 +49,8 @@ description: CV in English
 - **English**  
   - Business level  
     - (TOEIC-IP: 755)  
-
+    - **Speaking/Listening**: Regularly attend meetings with global team members (approx. 3 times a week).
+    - **Reading/Writing**: Daily communication with global team members via Teams and other tools.
 ---  
 ---  
 
@@ -46,12 +58,18 @@ description: CV in English
 
 ### **1Finity Inc., Japan** 
 
-**Software Engineer** *(Jul. 2025 – Present)*  
-- **Developing firmware of “Virtualize” 5G Base Stations (vRAN)**  
-  - [Team] 6 members  
-  - Improved file parser processing speed (100x) by optimizing algorithms ($O(n^2) \to O(n)$)
-    - (C, Mobile Network) 
-
+**System Software Engineer** *(Jul. 2025 – Present)*  
+- **Developing System Software for 5G Base Stations (vRAN)**
+  - **Responsibilities**: Specification review, design, implementation, testing, and development of utility tools.
+  - **Achievements**:
+    - Improved file parser processing speed by ~100x (from 3,000ms to 30ms) by optimizing the algorithm from $O(n^2)$ to $O(n)$.
+    - Increased development productivity by ~20x (from 300 to 6,000 LoC/person-month) by leveraging AI agents (GitHub Copilot, Windsurf) and shared the expertise within the department.
+  - **Environment**:
+    - OS: Linux
+    - Languages: C, Ruby, Go, Python
+    - Tools: Docker, GDB, Wireshark, Windsurf, GitHub Copilot
+  - **Team Size**: 100+ members
+  
 ---  
 
 ### **Fujitsu Limited, Japan** 
@@ -60,8 +78,8 @@ description: CV in English
 - **Seconded to 1Finity Inc.**  
  
 **Software Engineer** *(Apr. 2025 – Jul. 2025)*  
-- **New Employee Training**  
-
+- **New Employee Training**
+  - Business etiquette, software development training (C, Java).
 ---  
 
 ### **Yukai Engineering Inc., Japan** 
@@ -86,7 +104,7 @@ description: CV in English
 **Technical Assistant (Part-time)** *(Nov. 2022 – Mar. 2025)*  
 - **Researched SoS (System of Systems)**  
 - **Built robot simulation environment**  
-  - (Robotics, Unity, NATS, ROS, C#, Go)  
+  - (Unity, NATS, ROS, C#, Go)  
 - **Evaluated robot development methods using interactive AI**  
   - (AI, Robotics)  
 
@@ -101,24 +119,24 @@ description: CV in English
 
 ### **Sony Corporation, Japan** 
 
-**Embedded Software Engineer (Internship)** *(Aug. 2023 – Sep. 2023)*  
+**Embedded Software Engineer (Internship)** *(Aug. – Sep. 2023)*  
 - **Developed embedded software for cameras**  
   - Tilt correction System  
     - (Embedded, Android, C++, Image Processing)  
 
 ---  
 
-### **Renesas Electronics Corporation, Japan** 
+### **Renesas Electronics Corporation, Japan**
 
-**Application Engineer (Internship)** *(Sep. 2022 – Sep. 2022)*  
-- **Evaluated EV motor control systems**  
+**Application Engineer (Internship)** *(Sep. 2022)*
+- **Evaluated EV motor control systems**
   - (MATLAB/Simulink)  
 
 ---  
 
 ### **Toyota Motor Corporation, Japan**  
 
-**User Experience Engineer (Internship)** *(Sep. 2022 – Sep. 2022)*  
+**User Experience Engineer (Internship)** *(Sep. 2022)*  
 - **Developed UI/UX application from planning to coding.**  
   - [Team] 3 members  
   - Development of driving assistance apps  
@@ -126,9 +144,9 @@ description: CV in English
 
 ---  
 
-### **Mitsubishi Electric Engineering Company, Japan**  
+### **Mitsubishi Electric Engineering Company, Japan**
 
-**Embedded Software Engineer (Internship)** *(Feb. 2020 – Feb. 2020)*  
+**Embedded Software Engineer (Internship)** *(Feb. 2020)*
 - **Developed embedded software for FA equipments**  
   - (Embedded, C)  
 
@@ -136,7 +154,7 @@ description: CV in English
 
 ### **JTEKT Corporation**  
 
-**Skilled Worker (Internship)** *(Feb. 2019 – Mar. 2019)*  
+**Skilled Worker (Internship)** *(Feb. – Mar. 2019)*  
 - **Assembled and packed bearings**  
   - (Toyota Production System)  
 
@@ -149,12 +167,9 @@ description: CV in English
 
 **Graduate School of Informatics, Department of Computing and Software Systems**  
 **Master of Informatics** *(Apr. 2022 – Mar. 2025)*
-- **Research:** UAV (Unmanned Aerial Vehicle) software development  
-  - Implementation of inter-core communication libraries  
-  - Microcontroller communication processing via serial communication  
-  - Sensor control (e.g., GPS)  
-    - (Embedded Systems, RTOS, Multi-core, C++)  
-- **Focused on embedded systems and took the following major courses:**
+- **Research: Firmware development for small drones**
+  - Designed communication architecture, implemented inter-core and serial communication, and developed sensor control logic (e.g., for GPS).
+  - **Environment**: Linux, RTOS, C, C++, C#, Go, Docker, ROS, UART, JTAG, Wireshark, Raspberry Pi
   <details markdown="1">
   <summary style="cursor: pointer; font-weight: bold; background-color: #f6f8fa; padding: 8px; border-radius: 6px; border: 1px solid #d0d7de;">📚 Major Courses <small style="font-weight: normal; color: #656d76;">(Click to expand)</small></summary>
   <div markdown="1" style="padding: 16px; border: 1px solid #d0d7de; border-top: none; border-bottom-left-radius: 6px; border-bottom-right-radius: 6px; margin-top: -1px; background-color: #fff;">
@@ -256,39 +271,49 @@ description: CV in English
 ---  
 ---    
 
-## **Skills**  
+## **Technical Skills**
 
-### **Programming Languages**  
+### **Software**
+- **Languages**: C, C++, Python, Go, C#, Java, TypeScript, Ruby
+- **Low-Level Technologies**: Linux, RTOS, Bare-metal, HAL (Hardware Abstraction Layer)
+- **Networking**: 5G, I2C, SPI, UART
 
-[![My Skills](https://skillicons.dev/icons?i=c,cpp,cs,go,py)](https://skillicons.dev)  
+### **Hardware**
+- **Platforms**: Sony Spresense, Raspberry Pi, Arduino, STM32, Android
+- **Electronics**: Reading schematics and datasheets
+- **Debugging**: GDB, JTAG (OpenOCD), Oscilloscope
 
-### **Frameworks & Tools**  
+### **Others**
+- **Frameworks & Tools**: Git, Docker, CI/CD, ROS, micro-ROS, NATS, Unity, MATLAB/Simulink
+- **AI Technologies**: GitHub Copilot, Windsurf
 
-[![My Skills](https://skillicons.dev/icons?i=docker,flutter,git,ros,unity)](https://skillicons.dev)  
+---
+---
 
 ### **Certifications**  
 
-- **Applied Information Technology Engineer Exam**  
-- **Fundamental Information Technology Engineer Exam**  
-- **Certified Engineer (Information Engineering Division)**  
-- **Deep Learning for GENERAL**  
-- **Hazardous Materials Engineer (Type 4)**  
-- **Second-Class Digital Telecommunications Engineer**  
-- **Class 2 Electrician License**  
+- **In Progress**: Embedded Systems Specialist Examination
+- **Jun. 2022**: Applied Information Technology Engineer Exam
+- **Apr. 2021**: Fundamental Information Technology Engineer Exam
+- **Sep. 2020**: Completed enPiT2 Embedded Systems QuadPro Program
+- **Jul. 2020**: JDLA Deep Learning for GENERAL 2020 #2
+- **Apr. 2020**: Associate Engineer (Information Engineering)
+- **Jan. 2017**: Second-Class Digital Telecommunications Engineer
+- **Oct. 2016**: Class 2 Electrician License
 
----  
+---
 ---  
 
 ## **Publications**  
 
-- Rintaro Okudera et al.Yixiao Li, Yutaka Matsubara, Hiroaki Takada, "A COTS-based Lightweight, Low-power and Versatile Companion Computer for Nano UAVs", Sensors & Transducers, Vol.268, No.1, pp. 37-44, Apr 2025. [[Link]](https://sensorsportal.com/p_3359.html)
+- Rintaro Okudera, et al. "A COTS-based Lightweight, Low-power and Versatile Companion Computer for Nano UAVs", Sensors & Transducers, Vol.268, No.1, pp. 37-44, Apr 2025. [[Link]](https://sensorsportal.com/p_3359.html)
 
 ---  
 ---  
 
 ## **Conference Presentations**  
 
-- Rintaro Okudera, Yixiao Li, Yutaka Matsubara, Hiroaki Takada, "A Lightweight, Low-Power and Versatile Companion Computer for Nano UAVs, Proceedings of the 1st International Conference on Drones and Unmanned Systems (DAUS' 2025), pp. 292-295, Granada, Spain, Feb 2025. [[Link]](https://doi.org/10.13140/RG.2.2.18747.94240)
+- Rintaro Okudera, et al. "A Lightweight, Low-Power and Versatile Companion Computer for Nano UAVs", Proceedings of the 1st International Conference on Drones and Unmanned Systems (DAUS' 2025), pp. 292-295, Granada, Spain, Feb 2025. [[Link]](https://doi.org/10.13140/RG.2.2.18747.94240)
 
 ---  
 ---  
@@ -319,7 +344,7 @@ description: CV in English
 ### **Toyohashi City, Aichi Prefecture**  
 
 **Event Management** *(Aug. 2025)*  
-- Volunteer staff for a garden railway riding event at Toyohashi City Zoo
+- Volunteer staff for a rideable miniature railway event at Toyohashi City Zoo
 
 
 **Workshop Instructor ("Let’s Build and Ride 5-Inch Gauge Railway Vehicles")**  *(Jul. 2021)* 
