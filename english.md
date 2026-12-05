@@ -299,6 +299,11 @@ Embedded Software Engineer with a strong foundation in electrical, electronic, a
 ### **Certifications**  
 
 - **In Progress**: Embedded Systems Specialist Examination
+- **Nov. 202６**: Claude Certified Associate - Foundations
+- **Nov. 202６**: Claude Certified Architect - Professional
+- **Nov. 202６**: Claude Certified Architect - Foundations
+- **Nov. 202６**: Claude Certified Developer - Professional
+- **Oct. 202６**: Claude Certified Developer - Foundations
 - **Jun. 2022**: Applied Information Technology Engineer Exam
 - **Apr. 2021**: Fundamental Information Technology Engineer Exam
 - **Sep. 2020**: Completed enPiT2 Embedded Systems QuadPro Program

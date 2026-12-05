@@ -343,6 +343,11 @@ description: CV in Japanese
 ## **資格・免許**
 
 - 勉強中: エンベデッドシステムスペシャリスト
+- 2026年11月: Claude Certified Associate - Foundations
+- 2026年11月: Claude Certified Architect - Professional
+- 2026年11月: Claude Certified Architect - Foundations
+- 2026年11月: Claude Certified Developer - Professional
+- 2026年10月: Claude Certified Developer - Foundations
 - 2022年06月: 応用情報技術者
 - 2021年04月: 基本情報技術者
 - 2020年09月: enPiT2組込みシステム分野QuadProプログラム 修了
