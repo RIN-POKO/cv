@@ -63,7 +63,7 @@ Embedded Software Engineer with a strong foundation in electrical, electronic, a
 - **Project: System Software Development for Mobile Phone Base Stations**
   - **Responsibilities**: Specification review, design, implementation, testing, and development of utility tools.
   - **Achievements**:
-    - Achieved a **~1,000x speedup** in file parser processing (from 3,000ms to 30ms) by optimizing the algorithm from O(n²) to O(n).
+    - Achieved a **~1,00x speedup** in file parser processing (from 3,000ms to 30ms) by optimizing the algorithm from O(n²) to O(n).
     - Increased development efficiency by **~20x** (from 300 to 6,000 LoC/person-month) using AI agents (GitHub Copilot, Windsurf) and documented this know-how for the department.
     - Daily technical collaboration in English with the development team in India.
   - **Environment**: OS: Linux; Languages: C, Ruby, Go, Python; Tools: Docker, GDB, Wireshark, Windsurf, GitHub Copilot.
