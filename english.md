@@ -25,11 +25,7 @@ description: CV in English
 
 ## **Profile**
 
-I am a System Software Engineer at Fujitsu's Software Development Center, currently seconded to 1Finity Inc., where I develop system software for 5G mobile base stations. I collaborate with a global team of over 100 members, handling a wide range of tasks from specification review and design to implementation and testing.
-
-My interest in embedded systems began in high school and led me to major in it during my graduate studies, where I developed a control system for small drones (C++/Linux/RTOS) and published my work in a peer-reviewed international conference and journal. I also have hands-on experience developing firmware and device drivers for communication robots using STM32/I2C in C at Yukai Engineering Inc.
-
-My strength lies in my ability to design optimal software based on a deep understanding of hardware architecture (schematics, datasheets), and I am skilled in optimization and technical specification adjustments with overseas vendors and teams in English.
+Embedded Software Engineer with a strong foundation in electrical, electronic, and mechanical engineering, experienced in everything from low-level hardware control to system software development. After researching embedded drone control systems (multi-core processing and sensor control) at Nagoya University and developing robotics firmware at Yukai Engineering, joined FUJITSU LIMITED as a full-time engineer. Developed 5G mobile base station software, achieving a 100x speedup via O(n^2) to O(n) algorithm optimization, boosting productivity 20x with AI agents, and collaborating daily in English with offshore teams in India. Currently developing firmware for the latest Fujitsu supercomputer.
 
 ---
 ---
@@ -60,7 +56,10 @@ My strength lies in my ability to design optimal software based on a deep unders
 
 *(Apr. 2025 – Present)*
 
-**System Software Engineer (Seconded from 1Finity Inc.)** *(Jul. 2025 – Present)*
+**Software Engineer** *(Dec. 2026 – Present)*
+- **Project: Firmware Development for HPC**
+
+**System Software Engineer (Seconded from 1Finity Inc.)** *(Jul. 2025 – Nov. 2026)*
 - **Project: System Software Development for Mobile Phone Base Stations**
   - **Responsibilities**: Specification review, design, implementation, testing, and development of utility tools.
   - **Achievements**:
